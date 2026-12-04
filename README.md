@@ -1,28 +1,54 @@
-<h1 align="center">Hi 👋, I'm Moamen Mohamed Ahmed</h1>
-<h3 align="center">A fresh graduate AI Engineer from Egypt</h3>
+# Hi, I'm Moamen Gaber
 
-- I’m currently learning **AI Engineering Principles**
+### AI Engineer | Computer Engineering Graduate
 
-- How to reach me **moamengaber2002@gmail.com**
+I'm a recent Computer Engineering graduate interested in building practical AI solutions. My background includes machine learning, deep learning, computer vision, medical image analysis, and data science. I'm currently expanding my AI engineering skills, with a focus on LLM-based applications, Retrieval-Augmented Generation (RAG), and API development with FastAPI.
 
-- Know about my experiences:
+I'm currently looking for entry-level opportunities in AI Engineering where I can contribute, learn, and grow.
 
-I fully finished a DataScience and AI Diploma from AMIT Learning which started from 2024-11-8 to 2025-07-4 with a duration of 220 hours. The topics covered in this diploma were:
-- Python
-- DataScience
-- MachineLearning
--  DeepLearning
--  ComputerVision
--  NLP
+## Technical Skills
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://www.linkedin.com/in/moamenmohamedahmed" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="moamen gaber" height="30" width="40" /></a>
-<a href="https://kaggle.com/moamengaber" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/kaggle.svg" alt="moamengaber" height="30" width="40" /></a>
-<a href="https://codeforces.com/profile/moamengaber" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/codeforces.svg" alt="moamengaber" height="30" width="40" /></a>
-</p>
+- **Programming Languages:** Python, C++, Java
+- **AI & Data Science:** Machine Learning, Deep Learning, Computer Vision, Medical Image Analysis, Data Analysis
+- **Libraries & Frameworks:** TensorFlow, Keras, Scikit-learn, OpenCV, NumPy, Pandas
+- **Backend & Databases:** FastAPI, PostgreSQL, MongoDB
+- **Tools:** Git, Docker, Linux, Jupyter Notebook, VS Code, Neovim, Kaggle
+- **Currently Exploring:** Large Language Models (LLMs), Retrieval-Augmented Generation (RAG), and AI Engineering concepts
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://www.w3schools.com/cpp/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="cplusplus" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://www.java.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/> </a> <a href="https://opencv.org/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/opencv/opencv-icon.svg" alt="opencv" width="40" height="40"/> </a> <a href="https://pandas.pydata.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/2ae2a900d2f041da66e950e4d48052658d850630/icons/pandas/pandas-original.svg" alt="pandas" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> <a href="https://www.qt.io/" target="_blank" rel="noreferrer"> <img src="https://upload.wikimedia.org/wikipedia/commons/0/0b/Qt_logo_2016.svg" alt="qt" width="40" height="40"/> </a> <a href="https://scikit-learn.org/" target="_blank" rel="noreferrer"> <img src="https://upload.wikimedia.org/wikipedia/commons/0/05/Scikit_learn_logo_small.svg" alt="scikit_learn" width="40" height="40"/> </a> <a href="https://seaborn.pydata.org/" target="_blank" rel="noreferrer"> <img src="https://seaborn.pydata.org/_images/logo-mark-lightbg.svg" alt="seaborn" width="40" height="40"/> </a> <a href="https://www.tensorflow.org" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/tensorflow/tensorflow-icon.svg" alt="tensorflow" width="40" height="40"/> </a> </p>
+## Featured Projects
 
-<p><img align="center" src="https://github-readme-stats.vercel.app/api/top-langs?username=moamengaber2&show_icons=true&locale=en&layout=compact" alt="moamengaber2" /></p>
+### [BrainTumorNet — Explainable Brain Tumor Classification](https://github.com/Abdalluh28/brain-tumor)
+
+**Graduation project** focused on an assistive system for classifying brain MRI scans into four categories: GBM, LGG, metastasis, and healthy. The project integrates Explainable AI (XAI) techniques to make model predictions more interpretable.
+
+**Focus areas:** Python, Deep Learning, Computer Vision, Medical Imaging, Explainable AI
+
+### [Brain MRI 2D Tumor Segmentation](https://github.com/MoamenGaber2/brain_mri_2d_segmentation)
+
+Implemented a 2D brain MRI tumor segmentation pipeline using a U-Net architecture. The workflow covers data preparation, preprocessing, augmentation, model training, and evaluation, with a PyQt5 GUI for visualizing predictions.
+
+**Technologies:** Python, TensorFlow, U-Net, PyQt5
+
+### [Brazilian E-Commerce — ETA Prediction](https://github.com/eltohamy3/Brazilian-E-Commerce-Public-Dataset-by-Olist)
+
+A regression-based data science project using the Brazilian E-Commerce dataset by Olist, focused on estimating delivery time (ETA) from structured e-commerce and logistics data. The work includes data analysis, preprocessing, feature handling, visualization, and predictive modeling.
+
+**Technologies:** Python, Matplotlib, Regression, Data Preprocessing
+
+## Education & Certifications
+
+- **Bachelor's Degree in Computer Engineering** — Banha University, Faculty of Engineering (2021–2026)
+- **Data Science and AI Diploma** — AMIT Learning, Cairo, Egypt (Nov 2024–Jun 2025)  
+  Coursework included Python, Data Science, Machine Learning, Deep Learning, Computer Vision, and Natural Language Processing.
+- **IELTS** — British Council (2020)
+
+## Connect with Me
+
+- **Email:** [moamengaber2002@gmail.com](mailto:moamengaber2002@gmail.com)
+- **LinkedIn:** [linkedin.com/in/moamenmohamedahmed](https://www.linkedin.com/in/moamenmohamedahmed)
+- **Kaggle:** [kaggle.com/moamengaber](https://www.kaggle.com/moamengaber)
+- **GitHub:** [github.com/MoamenGaber2](https://github.com/MoamenGaber2)
+
+---
+
+*Based in Cairo, Egypt.*
