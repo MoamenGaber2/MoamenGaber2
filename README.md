@@ -1,13 +1,11 @@
 <h1 align="center">Hi 👋, I'm Moamen Mohamed Ahmed</h1>
-<h3 align="center">A passionate DataScientist from Egypt</h3>
+<h3 align="center">A fresh graduate AI Engineer from Egypt</h3>
 
-- 🔭 I’m currently working on [brain_mri_2d_segmentation](https://github.com/MoamenGaber2/brain_mri_2d_segmentation)
+- I’m currently learning **AI Engineering Principles**
 
-- 🌱 I’m currently learning **DeepLearning, ComputerVision, and NLP**
+- How to reach me **moamengaber2002@gmail.com**
 
-- 📫 How to reach me **moamengaber2002@gmail.com**
-
-- 📄 Know about my experiences:
+- Know about my experiences:
 
 I fully finished a DataScience and AI Diploma from AMIT Learning which started from 2024-11-8 to 2025-07-4 with a duration of 220 hours. The topics covered in this diploma were:
 - Python
