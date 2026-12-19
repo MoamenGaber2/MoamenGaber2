@@ -17,11 +17,22 @@ I'm currently looking for entry-level opportunities in AI Engineering where I ca
 
 ## Featured Projects
 
-### [BrainTumorNet — Explainable Brain Tumor Classification](https://github.com/Abdalluh28/brain-tumor)
+### [Mini-RAG – Retrieval-Augmented Generation Backend](https://github.com/MoamenGaber2/mini-RAG)
 
 **Graduation project** focused on an assistive system for classifying brain MRI scans into four categories: GBM, LGG, metastasis, and healthy. The project integrates Explainable AI (XAI) techniques to make model predictions more interpretable.
 
 **Focus areas:** Python, Deep Learning, Computer Vision, Medical Imaging, Explainable AI
+
+### [BrainTumorNet — Explainable Brain Tumor Classification](https://github.com/Abdalluh28/brain-tumor)
+
+• Built a modular FastAPI backend for document ingestion, supporting PDF/TXT parsing, configurable chunking, and
+MongoDB persistence.
+• Implemented embedding generation, Qdrant vector indexing, and semantic similarity search to retrieve relevant
+document chunks.
+• Integrated configurable OpenAI/Cohere providers for embeddings and text generation, with asynchronous REST
+endpoints, environment-based configuration, and Docker Compose
+
+**Focus areas:** FastAPI, MongoDB, Qdrant, Docker, RAG, LLMs
 
 ### [Brain MRI 2D Tumor Segmentation](https://github.com/MoamenGaber2/brain_mri_2d_segmentation)
 
